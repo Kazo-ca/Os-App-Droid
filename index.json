@@ -1,0 +1,10 @@
+{
+  "appId": "com.example.my-app",
+  "versions": [
+    {
+      "version": "1.0.1",
+      "path": "1.0.1/com.example.my-app-1.0.1.kazoapp",
+      "sha256": "7ed5b18eb8cbcff8607ea0a694dccc8bdd7e72c056179cb88a4fce950dd3abb8"
+    }
+  ]
+}
