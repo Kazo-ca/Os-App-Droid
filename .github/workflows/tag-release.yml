@@ -28,7 +28,7 @@ jobs:
   tag:
     uses: ./.github/workflows/kazoos-tag-release.yml
     with:
-      app-directory: src/Kazo.Os.App
+      app-directory: src/Kazo.Droid
       commit: ${{ inputs.commit }}
       branch: ${{ inputs.branch }}
       publish: ${{ inputs.publish }}

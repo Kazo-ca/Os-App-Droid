@@ -1,1 +1,1 @@
-A Kazo OS window app made with the kazoos-solution template.
+Android apps in Kazo OS, in a virtual machine of Os-x86 (in development).
