@@ -1,7 +1,7 @@
 {
-  "repository": "https://github.com/example/Os-App-MyApp",
-  "project": "src/Kazo.Os.App/Kazo.Os.App.csproj",
-  "category": "productivity",
-  "tags": ["sample"],
+  "repository": "https://github.com/Kazo-ca/Os-App-Droid",
+  "project": "src/Kazo.Droid/Kazo.Droid.csproj",
+  "category": "emulation",
+  "tags": ["android", "emulation", "virtual-machine", "os-x86"],
   "license": "MIT"
 }

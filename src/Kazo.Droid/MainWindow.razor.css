@@ -1,0 +1,20 @@
+.droid-window {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: var(--kos-surface, #0d1117);
+    color: var(--kos-text, #c9d1d9);
+}
+
+.droid-header {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--kos-border, #30363d);
+    color: var(--kos-accent, #3ddc84);
+    font-weight: bold;
+}
+
+.droid-body {
+    flex: 1;
+    padding: 14px;
+    line-height: 1.5;
+}

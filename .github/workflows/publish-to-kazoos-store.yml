@@ -18,5 +18,5 @@ jobs:
   submit:
     uses: ./.github/workflows/kazoos-publish-to-store.yml
     with:
-      app-directory: src/Kazo.Os.App
+      app-directory: src/Kazo.Droid
     secrets: inherit

@@ -4,25 +4,41 @@
 
 <img src="store/icon.png" alt="" width="96" align="right">
 
-# Kazo.Os.App
+# Kazo Droid
 
-Décrivez votre app ici : ce qu'elle fait, comment s'en servir, ce dont elle a besoin.
+Kazo Droid fait tourner des apps Android dans Kazo OS. Android (LineageOS, tiré du projet libre
+wasmdroid) tourne dans une machine virtuelle d'Os-x86, entièrement dans votre navigateur.
 
-Ce texte est affiché sur la fiche de l'app dans le Kazo OS Store.
+**En développement.** Cette version est provisoire : l'écran d'Android, le toucher, le son et
+l'installation des fichiers `.apk` arrivent.
+
+Ce qu'il faudra :
+
+- La fonctionnalité Os-x86.
+- Chrome ou Edge sur ordinateur, ou Chrome sur Android, et environ 3 Go de mémoire pour l'onglet.
+- L'image Android, que vous téléchargez vous-même depuis le lien donné par l'app, puis choisissez
+  au premier démarrage. Kazo n'héberge aucune image.
+- Des apps compilées pour arm64, par exemple depuis F-Droid. Google Play n'est pas disponible.
+
+Android est une marque de Google LLC. Kazo Droid n'est affilié ni à Google ni à LineageOS.
 
 <!-- /Fiche du Store -->
 
 ## Essayer
 
-<!-- Remplacez com.example.my-app par l'id de votre app (l'Id de la classe [AppManifest]). -->
-[Ouvrir Kazo.Os.App dans Kazo OS](https://os.kazo.ca/?autolaunch=com.example.my-app) : le lien démarre Kazo OS, installe l'app depuis le Store officiel et l'ouvre.
+[Ouvrir Kazo Droid dans Kazo OS](https://os.kazo.ca/?autolaunch=ca.kazo.droid) : le lien démarre Kazo OS, installe l'app depuis le Store officiel et l'ouvre.
 
-Ou ouvrez [Kazo OS](https://os.kazo.ca/) et installez Kazo.Os.App depuis le **Kazo OS Store**, ou dans le
+Ou ouvrez [Kazo OS](https://os.kazo.ca/) et installez Kazo Droid depuis le **Kazo OS Store**, ou dans le
 Terminal de Kazo OS, en administrateur : `sudo kazopkg install <propriétaire>/<dépôt>`.
 
 ## À propos de Kazo OS
 
 [Kazo OS](https://github.com/Kazo-ca/Os) est un système d'exploitation simulé qui tourne dans le navigateur, écrit en C# avec Blazor WebAssembly. Il offre un environnement complet pour développer et exécuter des applications : bureau et fenêtres, système de fichiers persistant, processus, shell POSIX, réseau simulé, le Kazo OS Store, et un SDK public (paquets NuGet) pour créer des apps comme celle-ci. Essayez-le sur <https://os.kazo.ca/> (PWA, fonctionne hors ligne).
+
+## Plan
+
+Kazo Droid suit le [plan Android d'Os-x86](https://github.com/Kazo-ca/Os-x86/blob/android/base/docs/fr/plan-android.md).
+Ce que fait ce dépôt est dans [doc/fr/README.md](doc/fr/README.md).
 
 ## Développement
 
@@ -30,11 +46,12 @@ Un dépôt d'app Kazo OS, créé avec le modèle `kazoos-solution`.
 
 | Dossier | Contenu |
 | --- | --- |
-| `src/Kazo.Os.App` | L'app (app fenêtrée ; sa classe `[AppManifest]` génère `manifest.json`) |
-| `src/Kazo.Os.App.Os` | Un hôte qui lance tout Kazo OS avec les apps de base et cette app : le projet à démarrer |
-| `tests/Kazo.Os.App.Tests` | Les tests de l'app |
+| `src/Kazo.Droid` | L'app (app fenêtrée ; sa classe `[AppManifest]` génère `manifest.json`) |
+| `src/Kazo.Droid.Os` | Un hôte qui lance tout Kazo OS avec les apps de base et cette app : le projet à démarrer |
+| `tests/Kazo.Droid.Tests` | Les tests de l'app |
 | `external/KazoOs` | Le dépôt Kazo OS en sous-module git, sur un tag de release |
 | `store/` | Ce que montre le Kazo OS Store : icône (PNG 256×256), descriptions courtes, descriptions, `store.json` |
+| `doc/` | La documentation de l'app en français (`doc/fr/`) et en anglais (`doc/en/`) : [plan de Kazo Droid](doc/fr/README.md) |
 
 ### Premiers pas
 
@@ -48,8 +65,8 @@ git submodule add --depth 1 https://github.com/Kazo-ca/Os.git external/KazoOs
 git -C external/KazoOs checkout v<version de Kazo OS>
 ```
 
-Ouvrez ensuite le `.sln` dans Visual Studio ou Rider et démarrez `Kazo.Os.App.Os`,
-ou lancez `dotnet run --project src/Kazo.Os.App.Os`.
+Ouvrez ensuite le `.sln` dans Visual Studio ou Rider et démarrez `Kazo.Droid.Os`,
+ou lancez `dotnet run --project src/Kazo.Droid.Os`.
 
 ### La version de Kazo OS
 

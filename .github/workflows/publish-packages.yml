@@ -16,4 +16,4 @@ jobs:
   publish:
     uses: ./.github/workflows/kazoos-publish-packages.yml
     with:
-      app-directory: src/Kazo.Os.App
+      app-directory: src/Kazo.Droid

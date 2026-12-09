@@ -37,7 +37,7 @@ jobs:
   update:
     uses: ./.github/workflows/kazoos-sdk-update.yml
     with:
-      app-directory: src/Kazo.Os.App
+      app-directory: src/Kazo.Droid
       version: ${{ github.event.client_payload.version || inputs.version || '' }}
       force: ${{ inputs.force || false }}
     secrets: inherit
